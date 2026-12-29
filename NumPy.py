@@ -9,6 +9,8 @@ print(f"Multiplication: {np.multiply(a,b)}")
 print(f"Division: {np.divide(a,b)}")
 print(f"Modulus: {np.mod(a,b)}")
 print(f"Power: {np.power(a,b)}")
+print("Of the entered array, max from the min of axis = 0",np.max(np.min(a,axis = 1)))
+
 
 
 
